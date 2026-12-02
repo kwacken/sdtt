@@ -1,0 +1,13 @@
+-arg -impredicative-set
+
+-R theories STT
+theories/LambdaPi.v
+theories/LambdaN.v
+
+-R lnameless STT
+lnameless/Finite.v
+lnameless/Unfinite.v
+lnameless/LocallyNameless.v
+
+-R tactics STT
+tactics/Generic.v
